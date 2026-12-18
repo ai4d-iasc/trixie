@@ -1,9 +1,19 @@
-# Current Trixie Operational Status [![#00FF00](https://placehold.co/18x18/00FF00/00ff00.png) **ONLINE** ![#00FF00](https://placehold.co/18x18/00FF00/00ff00.png)]
+# Current Trixie Operational Status [![#FF0000](https://placehold.co/18x18/FF0000/ff0000.png) **OFFLINE** ![#FF0000](https://placehold.co/18x18/FF0000/ff0000.png)]
 
 ## Upcoming Planned Downtime
 All upcoming planned maintenance dates are subject to change to better meet operational needs
 
 ## Current Issues / Outages
+2026-12-18T1326
+
+As a precautionary measure, CIOB will be shutting down access to all of its managed clusters shortly after sending this message.
+A vulnerability has been identified on the clusters and the operating system manufacturers are currently developing a patch.
+We have no timelines as to when this patch will be made available, but rest assured that we will deploy the patch as soon as possible in order to re-open the access to the clusters.
+We will keep you informed as the situation progresses.
+ 
+Par mesure de précaution, le DDPI suspendra l’accès à tous les grappes (clusters) qu’il gère, peu après l’envoi du présent message. Une vulnérabilité a été décelée sur ces grappes, et les concepteurs des systèmes d’exploitation travaillent actuellement à l’élaboration d’un correctif.
+Nous ne sommes pas en mesure de préciser quand ce correctif sera disponible; soyez toutefois assurés que nous l’appliquerons dans les plus brefs délais afin de rétablir l’accès aux grappes.
+Nous vous tiendrons informés de l’évolution de la situation. 
 
 ## Past Events / Incidents
 
